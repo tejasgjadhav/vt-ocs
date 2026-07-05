@@ -1,0 +1,39 @@
+# VT-OCS canonical risk parameters — every number the system uses lives here.
+# Initial values from README §5. Backtest (Phase 3) calibrates; change via PR only.
+
+risk:
+  risk_per_trade_pct: 0.5          # of deployed capital; max 1.0 after 3 green months
+  stop_atr_multiple: 1.5           # N = ATR(20); test range 1.0-2.0
+  daily_loss_limit_pct: 1.5        # breach -> flatten, halt, notify
+
+pyramiding:
+  max_add_units: 2
+  add_trigger_atr: 0.5             # favorable move per add
+  trail_to_breakeven_after_unit: 3
+
+exposure:
+  single_stock_cap_pct: 8
+  single_sector_cap_pct: 25
+  max_concurrent_positions: 6
+
+cppi:
+  monthly_floor_pct: 95            # of start-of-month NAV
+  multiplier: 4                    # test 3-5; see README §1.7 for semantics
+  deployment_risk_divisor: 20      # ceiling = multiplier * cushion / divisor
+
+session:
+  opening_range_start: "09:15"
+  opening_range_end: "09:30"
+  entry_cutoff: "14:00"
+  force_flat: "15:15"
+  block_weekly_index_expiry: true  # confirm live NSE expiry calendar; do not hardcode weekday
+
+universe:
+  min_adv_crore: 25
+  max_spread_bps: 10
+  exclude_price_band_below_pct: 20
+
+backtest_costs:
+  slippage_bps_per_side_largecap: 10
+  slippage_bps_per_side_midcap: 20
+  include: [brokerage, stt, exchange_charges, gst, stamp_duty, sebi_charges]
