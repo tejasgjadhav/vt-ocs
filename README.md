@@ -133,7 +133,9 @@ The seven "agents" in the brief map to modules orchestrated by one scheduler pro
 on a solo budget, separate always-on agent processes add failure modes without adding
 edge. The kill switch is a module with unconditional authority inside the single event
 loop, which is *stronger* than inter-process veto. Engine/viewer separation follows the
-proven institutional-trader pattern.
+proven institutional-trader pattern. The full as-built agent workflow (gate order,
+override semantics, agent→module map) is diagrammed in
+[docs/agent-workflow.md](docs/agent-workflow.md).
 
 ---
 
