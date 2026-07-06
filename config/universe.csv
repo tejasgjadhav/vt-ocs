@@ -1,0 +1,151 @@
+symbol,sector,close,atr20,adv_cr,slip_bps
+HDFCBANK,Financial Services,801.05,14.54,2583.2,10
+ICICIBANK,Financial Services,1411.4,24.89,1982.9,10
+RELIANCE,Oil Gas & Consumable Fuels,1304.0,21.45,1817.7,10
+INFY,Information Technology,1047.2,33.01,1461.2,10
+BSE,Financial Services,3816.6,115.26,1257.4,10
+BHARTIARTL,Telecommunication,1910.4,33.03,1242.6,10
+SBIN,Financial Services,1047.2,17.16,1134.1,10
+HSCL,Chemicals,680.65,30.94,969.9,10
+M&M,Automobile and Auto Components,3136.9,73.75,922.5,10
+TCS,Information Technology,2081.3,52.14,887.9,10
+MCX,Financial Services,2800.0,87.18,887.0,10
+NETWEB,Information Technology,4424.9,212.59,885.4,10
+AXISBANK,Financial Services,1342.1,24.88,860.0,10
+BAJFINANCE,Financial Services,1031.4,22.81,856.7,10
+IFCI,Financial Services,75.91,5.02,846.9,10
+LT,Construction,4026.6,75.94,796.2,10
+OLAELEC,Automobile and Auto Components,44.1,2.25,767.4,10
+MARUTI,Automobile and Auto Components,14366.0,307.4,756.9,10
+VEDL,Metals & Mining,279.6,9.41,756.5,10
+ETERNAL,Consumer Services,281.65,7.68,748.2,10
+IDEA,Telecommunication,14.36,0.47,713.1,10
+MEESHO,Consumer Services,186.68,7.89,699.3,10
+GROWW,Financial Services,206.5,5.99,688.2,10
+HINDALCO,Metals & Mining,953.2,26.8,680.8,10
+INDIGO,Services,5426.5,125.33,676.2,10
+ADANIPOWER,Power,221.79,6.41,645.9,10
+DIXON,Consumer Durables,12456.0,356.3,644.4,10
+AEGISLOG,Oil Gas & Consumable Fuels,1325.4,63.34,624.3,10
+DATAPATTNS,Capital Goods,4507.0,220.85,606.2,10
+KOTAKBANK,Financial Services,396.75,7.53,600.2,10
+POWERINDIA,Capital Goods,31040.0,1394.75,598.6,10
+ADANIENT,Metals & Mining,3212.1,81.38,595.4,10
+TATASTEEL,Metals & Mining,190.33,3.61,573.1,10
+POLICYBZR,Financial Services,1576.0,49.48,570.6,10
+TRENT,Consumer Services,3349.5,86.76,547.9,10
+GVT&D,Capital Goods,4401.5,255.29,532.5,10
+SHRIRAMFIN,Financial Services,1065.6,24.69,532.0,10
+BEL,Capital Goods,418.05,8.69,526.7,10
+BHEL,Capital Goods,383.6,12.96,525.6,10
+HFCL,Telecommunication,214.48,9.79,516.6,10
+COFORGE,Information Technology,1464.0,49.51,515.1,10
+NTPC,Power,356.45,6.93,490.9,10
+EICHERMOT,Automobile and Auto Components,7339.5,170.3,487.0,10
+PERSISTENT,Information Technology,4704.8,164.25,478.6,10
+ZEEL,Media Entertainment & Publication,104.21,5.37,477.9,10
+SUZLON,Capital Goods,55.78,1.59,472.3,10
+TMPV,Automobile and Auto Components,342.6,10.97,468.5,10
+ASHOKLEY,Capital Goods,164.35,4.77,458.2,10
+HCLTECH,Information Technology,1139.0,33.06,457.4,10
+NATIONALUM,Metals & Mining,348.95,12.6,450.5,10
+CGPOWER,Capital Goods,892.55,26.53,439.6,10
+PINELABS,Financial Services,156.88,6.05,434.0,10
+CANBK,Financial Services,127.19,3.19,428.5,10
+ADANIPORTS,Services,1874.2,37.43,417.5,10
+ATHERENERG,Automobile and Auto Components,1130.0,45.23,404.5,10
+CARTRADE,Consumer Services,2699.6,139.42,400.8,10
+TMCV,Capital Goods,427.0,14.37,397.4,10
+TVSMOTOR,Automobile and Auto Components,3652.0,77.38,395.0,10
+ADANIGREEN,Power,1556.2,44.07,394.5,10
+BANKBARODA,Financial Services,252.2,7.41,394.2,10
+WIPRO,Information Technology,175.44,3.52,391.9,10
+TEJASNET,Telecommunication,583.0,25.07,382.2,10
+ONGC,Oil Gas & Consumable Fuels,239.6,5.33,379.0,10
+LAURUSLABS,Healthcare,1542.3,42.44,369.8,10
+ADANIENSOL,Power,1568.8,49.64,364.5,10
+ASIANPAINT,Consumer Durables,2737.8,50.7,362.8,10
+BAJAJ-AUTO,Automobile and Auto Components,9785.5,197.8,351.9,10
+NIACL,Financial Services,185.9,9.71,341.8,10
+HAL,Capital Goods,4428.9,98.39,339.6,10
+HEROMOTOCO,Automobile and Auto Components,4852.6,97.3,335.1,10
+MUTHOOTFIN,Financial Services,3062.1,89.96,334.5,10
+POLYCAB,Capital Goods,9600.0,224.05,332.7,10
+TECHM,Information Technology,1410.3,39.85,331.2,10
+LENSKART,Consumer Services,535.3,13.81,329.3,10
+KAYNES,Capital Goods,3333.8,104.87,325.5,10
+ITC,Fast Moving Consumer Goods,289.95,3.8,320.4,10
+OFSS,Information Technology,11260.0,319.93,320.1,10
+SUNPHARMA,Healthcare,1909.2,25.34,319.8,10
+KIRLOSENG,Capital Goods,2230.8,117.74,319.4,10
+HINDUNILVR,Fast Moving Consumer Goods,2201.2,39.62,318.6,10
+COALINDIA,Oil Gas & Consumable Fuels,438.7,8.72,313.7,10
+TITAN,Consumer Durables,4471.3,89.56,312.1,10
+YESBANK,Financial Services,24.65,0.67,311.7,10
+CHOLAFIN,Financial Services,1789.8,43.63,311.3,10
+BHARATFORG,Automobile and Auto Components,2136.7,61.85,305.6,10
+MOTHERSON,Automobile and Auto Components,147.2,3.95,305.3,10
+APARINDS,Capital Goods,14174.0,751.7,297.4,10
+SAIL,Metals & Mining,169.39,4.98,297.2,10
+AMBER,Consumer Durables,7484.5,237.72,295.2,10
+APOLLOHOSP,Healthcare,8893.5,132.18,284.5,10
+NYKAA,Consumer Services,310.3,7.96,281.0,10
+GMRAIRPORT,Services,112.8,2.8,280.2,10
+LODHA,Realty,1063.95,29.29,277.6,10
+ZENSARTECH,Information Technology,489.45,19.36,275.5,10
+ULTRACEMCO,Construction Materials,11680.0,187.1,274.8,10
+POWERGRID,Power,287.2,4.66,274.0,10
+SWIGGY,Consumer Services,246.11,7.99,273.3,10
+IDBI,Financial Services,83.84,3.9,267.3,10
+PAYTM,Financial Services,1221.4,36.32,265.5,10
+FEDERALBNK,Financial Services,327.4,5.87,264.0,10
+DMART,Consumer Services,3994.4,109.51,263.5,10
+VBL,Fast Moving Consumer Goods,507.9,12.35,258.9,10
+DLF,Realty,675.9,18.11,258.9,10
+CUMMINSIND,Capital Goods,5478.0,146.7,257.4,10
+CDSL,Financial Services,1350.6,31.78,257.1,10
+NESTLEIND,Fast Moving Consumer Goods,1459.8,30.72,255.7,10
+DELHIVERY,Services,507.45,14.08,254.9,10
+JIOFIN,Financial Services,239.35,4.44,250.8,10
+SAMMAANCAP,Financial Services,175.06,5.95,248.7,10
+GRSE,Capital Goods,2748.5,81.08,248.4,10
+WAAREEENER,Capital Goods,2853.0,68.41,248.2,10
+KALYANKJIL,Consumer Durables,382.05,13.27,245.9,10
+SOLARINDS,Chemicals,18823.0,562.2,245.5,10
+BPCL,Oil Gas & Consumable Fuels,308.15,7.92,243.0,10
+MAXHEALTH,Healthcare,1153.7,24.73,242.5,10
+WOCKPHARMA,Healthcare,1915.5,75.51,241.5,10
+NLCINDIA,Power,312.65,8.96,238.9,10
+HINDPETRO,Oil Gas & Consumable Fuels,399.25,11.5,238.8,10
+AUROPHARMA,Healthcare,1620.5,36.66,236.2,10
+INDUSTOWER,Telecommunication,383.3,9.17,234.3,10
+PFC,Financial Services,424.0,9.56,233.8,10
+CIPLA,Healthcare,1458.2,26.17,231.3,10
+DIVISLAB,Healthcare,6757.0,132.2,228.2,10
+DRREDDY,Healthcare,1374.1,27.49,227.9,10
+INDIANB,Financial Services,798.95,20.94,225.5,10
+UNIONBANK,Financial Services,162.77,3.98,225.1,10
+ATGL,Oil Gas & Consumable Fuels,721.75,24.89,224.2,10
+ICICIAMC,Financial Services,3334.8,94.95,221.6,10
+HDFCAMC,Financial Services,2800.2,65.7,220.4,10
+AUBANK,Financial Services,1058.4,26.57,218.5,10
+FORCEMOT,Automobile and Auto Components,18804.0,680.05,216.2,10
+TATAPOWER,Power,375.15,6.85,215.3,10
+RBLBANK,Financial Services,358.75,9.37,214.9,10
+IDFCFIRSTB,Financial Services,80.46,1.8,213.0,10
+HINDZINC,Metals & Mining,536.55,15.39,212.5,10
+BAJAJFINSV,Financial Services,1895.6,39.65,211.4,10
+NMDC,Metals & Mining,85.73,1.87,209.1,10
+PPLPHARMA,Healthcare,176.0,5.85,207.8,10
+TORNTPHARM,Healthcare,4790.7,96.42,206.1,10
+ANGELONE,Financial Services,352.25,10.91,205.6,10
+MARICO,Fast Moving Consumer Goods,839.0,16.17,204.3,10
+INDUSINDBK,Financial Services,974.35,22.92,204.0,10
+PNB,Financial Services,105.3,1.99,203.8,10
+MAZDOCK,Capital Goods,2543.6,59.19,202.8,10
+JSWINFRA,Services,326.05,11.15,201.3,10
+OIL,Oil Gas & Consumable Fuels,422.1,10.72,198.9,10
+ABB,Capital Goods,6950.5,173.07,198.8,10
+NHPC,Power,80.15,1.7,197.2,10
+GRASIM,Construction Materials,3180.9,53.76,196.2,10
+BDL,Capital Goods,1388.2,39.53,195.3,10

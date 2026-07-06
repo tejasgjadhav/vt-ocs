@@ -1,0 +1,3 @@
+# NSE weekly index expiry days (YYYY-MM-DD, one per line). New entries are blocked
+# on these dates. MANUAL for now — confirm the current NSE expiry calendar; the
+# schedule has changed before and must not be hardcoded to a weekday.

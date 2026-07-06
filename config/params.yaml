@@ -1,14 +1,20 @@
 # VT-OCS canonical risk parameters — every number the system uses lives here.
-# Initial values from README §5. Backtest (Phase 3) calibrates; change via PR only.
+# Initial values from README §5. Backtest/paper phase calibrates; change via commit only.
+
+capital:
+  paper_start_nav: 1000000         # ₹10 lakh PAPER capital — no real money anywhere
 
 risk:
-  risk_per_trade_pct: 0.5          # of deployed capital; max 1.0 after 3 green months
-  stop_atr_multiple: 1.5           # N = ATR(20); test range 1.0-2.0
+  risk_per_trade_pct: 0.5          # of NAV; max 1.0 only after 3 green months
+  stop_atr_multiple: 1.5           # N = ATR(20) daily; test range 1.0-2.0
   daily_loss_limit_pct: 1.5        # breach -> flatten, halt, notify
+
+signals:
+  min_relvol: 1.5                  # breakout candle vol vs 20-session time-of-day avg
 
 pyramiding:
   max_add_units: 2
-  add_trigger_atr: 0.5             # favorable move per add
+  add_trigger_atr: 0.5             # favorable move per add, from last unit's entry
   trail_to_breakeven_after_unit: 3
 
 exposure:
@@ -18,22 +24,28 @@ exposure:
 
 cppi:
   monthly_floor_pct: 95            # of start-of-month NAV
-  multiplier: 4                    # test 3-5; see README §1.7 for semantics
-  deployment_risk_divisor: 20      # ceiling = multiplier * cushion / divisor
+  multiplier: 4                    # test 3-5
+  deployment_risk_divisor: 10      # ceiling = multiplier * cushion / divisor
+                                   # = 2% NAV aggregate open risk at month start
+                                   # (divisor 20 allowed only 2 concurrent trades —
+                                   # relaxed for paper phase to collect evidence faster)
 
 session:
   opening_range_start: "09:15"
   opening_range_end: "09:30"
   entry_cutoff: "14:00"
   force_flat: "15:15"
-  block_weekly_index_expiry: true  # confirm live NSE expiry calendar; do not hardcode weekday
+  block_weekly_index_expiry: true  # dates listed in config/expiry_days.txt (manual —
+                                   # current NSE weekly expiry schedule unverified)
 
 universe:
   min_adv_crore: 25
-  max_spread_bps: 10
-  exclude_price_band_below_pct: 20
+  max_symbols: 150                 # top by ADV; keeps fallback-feed polling viable
+  # NOTE: bid-ask spread and price-band filters require a broker feed (Kite).
+  # Unavailable on the Yahoo fallback — flagged in every report.
 
 backtest_costs:
-  slippage_bps_per_side_largecap: 10
-  slippage_bps_per_side_midcap: 20
-  include: [brokerage, stt, exchange_charges, gst, stamp_duty, sebi_charges]
+  slippage_bps_large: 10           # ADV >= 100 cr
+  slippage_bps_mid: 20
+  # Cost stack (brokerage, STT, exchange, GST, stamp, SEBI) modeled in
+  # src/vtocs/execution/paper.py — rates UNVERIFIED, confirm on Zerodha charges page.
